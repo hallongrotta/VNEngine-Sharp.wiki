@@ -82,4 +82,4 @@ Clothing coordinate.
 
 # HoneySelect 2 & AI Shoujo
 
-Clothing set (to compensate for lack of coordinates)
+Clothing set (to compensate for lack of multiple outfits)
