@@ -78,4 +78,8 @@ advIKData
 
 # Koikatsu
 
+Clothing coordinate.
+
 # HoneySelect 2 & AI Shoujo
+
+Clothing set (to compensate for lack of coordinates)
