@@ -1,4 +1,4 @@
-# Common (Actor)
+# Common
 
 visible
 
